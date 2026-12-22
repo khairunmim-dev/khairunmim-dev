@@ -38,6 +38,10 @@ I am a final-year **BSc in Computer Science & Engineering** student at **Southea
 |---|---|
 | 📊 **Campaign Reporting**<br>Turning post views, likes, shares and comments into reach, impression and engagement reports.<br>CampaignView · Excel · CSV · Google Sheets | 🔬 **Research**<br>Final-year design project on Bangla social media text with multi-task learning.<br>Bangla NLP · BanglaBERT · XLM-RoBERTa · Affective Computing |
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,firebase,git,github,vscode,figma&theme=dark" alt="HTML, CSS, JavaScript, Firebase, Git, GitHub, VS Code and Figma">
+</p>
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Built with | Links |
