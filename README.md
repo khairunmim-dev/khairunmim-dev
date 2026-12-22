@@ -127,10 +127,6 @@ A multi-task learning model (one shared text encoder with task-specific heads) t
   <img src="https://streak-stats.demolab.com/?user=khairunmim-dev&theme=default&hide_border=false&border=D4A017&stroke=D4A017&ring=1E3A8A&fire=D4A017&currStreakNum=1E3A8A&sideNums=1E3A8A&currStreakLabel=1E3A8A&sideLabels=1E3A8A&dates=1E3A8A" alt="GitHub streak" height="165">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=khairunmim-dev&bg_color=ffffff&color=1E3A8A&line=D4A017&point=1E3A8A&area=true&area_color=D4A017&hide_border=true" alt="Contribution activity graph" width="100%">
-</p>
-
 ## 🤝 Connect with Me
 
 <p align="center">
