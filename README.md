@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.jpg" alt="Mst. Khairun Nessa Mim" width="100%"></p>
+<p align="center"><img src="assets/banner-animated.gif" alt="Mst. Khairun Nessa Mim" width="100%"></p>
 
 <h1 align="center">Hi 👋, I'm Mst. Khairun Nessa Mim</h1>
 <h3 align="center">CSE Student · Digital Marketing Intern (Influencer Marketing) · Aspiring Web Developer</h3>
