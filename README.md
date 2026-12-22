@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/khairunmim-dev/khairunmim-dev/main/assets/banner-animated.gif" alt="Mst. Khairun Nessa Mim" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/khairunmim-dev/khairunmim-dev/main/assets/banner-plum.gif" alt="Mst. Khairun Nessa Mim" width="100%"></p>
 
 <h1 align="center">Hi 👋, I'm Mst. Khairun Nessa Mim</h1>
 
